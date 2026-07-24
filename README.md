@@ -3,12 +3,12 @@
 **MyNote** adalah aplikasi catatan sederhana berbasis Android yang dirancang dengan antarmuka modern menggunakan Jetpack Compose. Aplikasi ini memungkinkan pengguna untuk mencatat ide, tugas, atau informasi penting dengan fitur kustomisasi seperti warna latar belakang ala *sticky note* dan penyematan catatan penting.
 
 ## Screenshots
+berikut adalah tampilan dari aplikasi:
 
-Berikut adalah tampilan dari aplikasi MyNote:
+|               Home Screen                |                Tambah Catatan                |                 Edit Catatan                 |                 About                  |
+|:----------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:--------------------------------------:|
+| ![Screenshot 1](screenshots/beranda.png) | ![Screenshot 2](screenshots/catatanbaru.png) | ![Screenshot 3](screenshots/editcatatan.png) | ![Screenshot 4](screenshots/about.png) |
 
-                 Beranda                  |                 Catatan Baru                 |                 Edit Catatan                 |                 About                  |
-:----------------------------------------:|:--------------------------------------------:|:--------------------------------------------:|:--------------------------------------:|
- ![Screenshot 1](screenshots/beranda.png) | ![Screenshot 2](screenshots/catatanbaru.png) | ![Screenshot 3](screenshots/editcatatan.png) | ![Screenshot 4](screenshots/about.png) |
 
 ---
 
